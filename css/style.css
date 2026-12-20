@@ -373,7 +373,7 @@
 .floco {
     position: absolute;
     top: -20px;
-    color: #ffffff;
+    color: #7193f0;
     opacity: 0.8;
     animation: cair linear infinite;
     text-shadow: 0 0 4px #8ab8d8;
@@ -421,4 +421,11 @@
     height: 5px;
     background: #d6bd75;
     border-radius: 2px;
+}
+/* NÃO IMPRIMIR OS EFEITOS DE NATAL */
+
+@media print {
+    #efeito-natal {
+        display: none !important;
+    }
 }
