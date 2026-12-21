@@ -38,7 +38,7 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    padding: 0mm 10mm 0 10mm;
+    padding: 0mm 10mm;
     overflow: hidden;
 }
 
